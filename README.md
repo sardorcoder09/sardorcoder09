@@ -40,7 +40,7 @@ sardorbek@backend ────────────────────�
 
 - **LinkedIn:** [Sardorbek](https://www.linkedin.com/in/dovron-soyipov-b1b0583aa/)
 - **Telegram:** [@your_username](https://t.me/your_username)
-- **GitHub:** [sardor-backend](https://github.com/sardor-backend)
+- **GitHub:** [sardorcoder09](https://github.com/sardorcoder09)
 
 ## 🐍 About Me
 
